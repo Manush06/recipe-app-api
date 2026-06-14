@@ -1,0 +1,15 @@
+# Git
+.git
+.gitignore
+
+# Docker
+.docker
+
+# Python
+app/_pycache___/
+app/*/_pycache___/
+app/*/*/_pycache___/
+app/*/*/*/ pycache_
+.env/
+.venv/
+venv/
